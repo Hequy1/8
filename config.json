@@ -1,0 +1,24 @@
+{
+  "name": "审计销售费用截止测试底稿生成系统",
+  "name_en": "Audit Sales Expense Cutoff Workpaper Generator",
+  "version": "1.0.0",
+  "author": "审计工具开发组",
+  "description": "智能识别发票、记账凭证、银行回单，自动生成销售费用截止测试审计底稿",
+  "port": 5000,
+  "auto_open_browser": true,
+  "check_updates": true,
+  "log_level": "info",
+  "max_file_size": 52428800,
+  "supported_formats": [".pdf"],
+  "supported_periods": {
+    "type": "annual",
+    "start_year": 2020,
+    "end_year": 2030
+  },
+  "features": {
+    "auto_detect_type": true,
+    "auto_detect_cutoff": true,
+    "cross_period_check": true,
+    "excel_export": true
+  }
+}
